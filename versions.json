@@ -1,0 +1,17 @@
+{
+  "artifacts": {
+    "ffmpeg.exe": "8b534e8380db409cdf29a622d84a86901c3b8ea747c1087f0146d2e21e9f3dcf"
+  },
+  "compiler": "clang 23.1.4",
+  "profile": "qsv-lite",
+  "sources": {
+    "ffmpeg-source": "e80875f9fcf5324c8b8baf10dcdefef289e2cbff",
+    "lcms2": "7717fce0d85447ef3b2df0cca2e99207c15eeecd",
+    "libplacebo": "275f7dea27924cdd34ab2e6c20e448b6bc4fab65",
+    "libshaderc": "b64fd42c4a2a9d501c47aca5d3571f7673a5e9cc",
+    "libsoxr": "945b592b70470e29f917f4de89b4281fbbd540c0",
+    "libvpl": "d77f9195cf495b937631607333288fd917ae8939",
+    "opus": "22244de5a79bd1d6d623c32e72bf1954b56235be",
+    "vulkan-headers": "ca4ece43971296ea761ab4d80425b2bdc142db71"
+  }
+}
